@@ -1,15 +1,15 @@
-# ToDo:
-..* Add Niels Thesis
-..* Change to the new License
-..* New Salinity function
-..* Proper grotz comments
+### ToDo:
+* 1 Add Niels Thesis
+* 2 Change to the new License
+* 3 New Salinity function
+* 4 Proper grotz comments
 
 
-# Done: 
-..* Niels teilt code mit Philipp
-..* Niels added reference data and plots
-..* Philipp tested Doxygen
-..* Set up repository/github
+### Done: 
+* Niels teilt code mit Philipp
+*  Niels added reference data and plots
+*  Philipp tested Doxygen
+*  Set up repository/github
 
 
 
