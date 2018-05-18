@@ -1,1 +1,35 @@
 Welcome to the SAMSIM wiki!
+
+
+### ToDo:
+* 1 Add Niels Thesis
+* 2 Change to the new License
+* 3 New Salinity function
+* 4 Proper grotz comments
+
+
+### Done: 
+* Niels teilt code mit Philipp
+*  Niels added reference data and plots
+*  Philipp tested Doxygen
+*  Set up repository/github
+
+
+
+Notizen von der EGU
+
+Ablauf:
+
+0. Niels Luise code schicken (cc Philipp mit), Philipp Nina und Dirk (cc Niels)
+
+1. Philipp setzt sich mit Lizenz/Github auseinander und Niels macht letzte Dokumentation Aenderungen und Plotscripts
+
+Deadline: 1. Mai
+
+2. Niels teilt code mit Philipp, Philipp baut mo_grotz doku aus, checkt doxygen, neue salintaet, test plots....
+
+Deadline: 1. Juni
+
+3. Release notes und neuer zip mit den papers und Masterarbeit
+
+Deadline 15. Juni
