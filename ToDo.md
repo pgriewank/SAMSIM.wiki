@@ -1,8 +1,8 @@
 # ToDo:
-..*Add Niels Thesis
-..*Change to the new License
-..*New Salinity function
-..*Proper grotz comments
+..* Add Niels Thesis
+..* Change to the new License
+..* New Salinity function
+..* Proper grotz comments
 
 
 # Done: 
