@@ -2,17 +2,17 @@ Welcome to the SAMSIM wiki!
 
 
 ### ToDo:
-* 1 Add Niels Thesis
-* 2 Change to the new License
-* 3 New Salinity function
-* 4 Proper grotz comments
+*  Add Niels Thesis
+*  New Salinity function
+*  Proper grotz comments
 
 
 ### Done: 
-* Niels teilt code mit Philipp
+*  Niels teilt code mit Philipp
 *  Niels added reference data and plots
 *  Philipp tested Doxygen
 *  Set up repository/github
+*  Change to the new License
 
 
 
