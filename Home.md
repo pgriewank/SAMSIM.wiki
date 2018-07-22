@@ -2,7 +2,6 @@ Welcome to the SAMSIM wiki!
 
 
 ### ToDo:
-*  Add some error detection for tank_flag
 *  Change background setting to grey for python 3 compatability
 *  New Salinity function
 *  Proper grotz comments
@@ -15,6 +14,7 @@ Welcome to the SAMSIM wiki!
 *  Set up repository/github
 *  Change to the new License
 *  Add Niels Thesis
+*  Add some error detection for tank_flag
 
 
 
