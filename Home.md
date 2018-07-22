@@ -2,7 +2,7 @@ Welcome to the SAMSIM wiki!
 
 
 ### ToDo:
-*  Add Niels Thesis
+*  Add some error detection for tank_flag
 *  New Salinity function
 *  Proper grotz comments
 
@@ -13,6 +13,7 @@ Welcome to the SAMSIM wiki!
 *  Philipp tested Doxygen
 *  Set up repository/github
 *  Change to the new License
+*  Add Niels Thesis
 
 
 
