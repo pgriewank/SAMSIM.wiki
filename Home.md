@@ -2,9 +2,8 @@ Welcome to the SAMSIM wiki!
 
 
 ### ToDo:
-*  Change background setting to grey for python 3 compatability
-*  New Salinity function
-*  Proper grotz comments
+* Make final reference run, make sure flushing is correctly set. 
+* Remake reference plots, and ensure plot scripts are up to date.
 
 
 ### Done: 
@@ -15,6 +14,9 @@ Welcome to the SAMSIM wiki!
 *  Change to the new License
 *  Add Niels Thesis
 *  Add some error detection for tank_flag
+*  Change background setting to grey for python 3 compatability
+*  New Salinity function
+*  Proper grotz comments
 
 
 
