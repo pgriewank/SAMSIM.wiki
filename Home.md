@@ -4,7 +4,7 @@ Welcome to the SAMSIM wiki!
 ### ToDo:
 * Make final reference run, make sure flushing is correctly set. 
 * Remake reference plots, and ensure plot scripts are up to date.
-* Redo doxygen documentation
+
 
 
 ### Done: 
@@ -18,6 +18,7 @@ Welcome to the SAMSIM wiki!
 *  Change background setting to grey for python 3 compatability
 *  New Salinity function
 *  Proper grotz comments
+* Redo doxygen documentation
 
 
 
