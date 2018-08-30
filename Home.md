@@ -2,9 +2,7 @@ Welcome to the SAMSIM wiki!
 
 
 ### ToDo:
-* Make final reference run, make sure flushing is correctly set. 
-* Remake reference plots, and ensure plot scripts are up to date.
-
+All done!
 
 
 ### Done: 
@@ -19,6 +17,9 @@ Welcome to the SAMSIM wiki!
 *  New Salinity function
 *  Proper grotz comments
 * Redo doxygen documentation
+* Make final reference run, make sure flushing is correctly set. 
+* Remake reference plots, and ensure plot scripts are up to date.
+
 
 
 
