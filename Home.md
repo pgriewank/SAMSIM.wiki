@@ -1,5 +1,8 @@
 Welcome to the SAMSIM wiki!
 
+### New ToDo:
+* Correct string handling for debug output
+* Make a better N_active and other checks for restart 
 
 ### ToDo:
 All done!
